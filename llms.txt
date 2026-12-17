@@ -1,0 +1,9 @@
+# UnlimitedBD Caption Readability Audit
+
+> Audit timed caption text for reading speed, line length, cue duration and overlap against configurable editorial thresholds.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Counts Unicode code points rather than graphemes or language-specific reading units. Does not certify accessibility compliance, transcription accuracy, translation or sync with audio.

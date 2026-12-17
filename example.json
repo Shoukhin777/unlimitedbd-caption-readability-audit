@@ -1,0 +1,14 @@
+{
+  "max_cps": 20,
+  "max_chars_line": 42,
+  "max_lines": 2,
+  "min_duration_ms": 500,
+  "max_duration_ms": 6000,
+  "cues": [
+    {
+      "start_ms": 0,
+      "end_ms": 1500,
+      "text": "Example caption"
+    }
+  ]
+}
